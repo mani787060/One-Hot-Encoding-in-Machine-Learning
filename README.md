@@ -277,9 +277,3 @@ One-Hot Encoding is an important feature-engineering technique for preparing cat
 This project provides a practical comparison of Pandas and Scikit-learn implementations while exploring reduced dummy encoding and frequency-based category grouping.
 
 The goal is to understand not only how to encode categorical variables, but also how to make encoding decisions that keep machine learning datasets meaningful and manageable.
-
----
-
-**Author:** [Mani Ratan](https://github.com/mani787060)
-
-**GitHub Repository:** [One-Hot-Encoding-in-Machine-Learning](https://github.com/mani787060/One-Hot-Encoding-in-Machine-Learning)
